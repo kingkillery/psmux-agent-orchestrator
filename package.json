@@ -1,6 +1,6 @@
 {
   "name": "psmux-agent-orchestrator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "psmux agent orchestration skill — spawn design, research, ML, eval, preview, and hooks-master agents in parallel psmux sessions on Windows. Installable for Claude Code, Codex, OhMyPi, OhMyClaude, agy, and Cursor.",
   "type": "module",
   "main": "bin/psmux-orchestrator.mjs",
