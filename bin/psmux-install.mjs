@@ -34,7 +34,7 @@ const SKILL_DIR = resolve(__dirname, "..");
 const HARNESS_CONFIG = {
   claude: {
     dir: ".claude",
-    skillPath: ["skills", "psmux"],
+    skillPath: ["skills", "psmux-agent-orchestrator"],
     postInstall: (target) => {
       // Claude Code: write a .claude/agents/psmux-orchestrator.md reference
       const agentsDir = resolve(target, "..", "..", "agents");
@@ -47,21 +47,21 @@ const HARNESS_CONFIG = {
   },
   codex: {
     dir: ".codex",
-    skillPath: ["skills", "psmux"],
+    skillPath: ["skills", "psmux-agent-orchestrator"],
     postInstall: () => {
       // Codex: agents/openai.yaml is already in the agents/ folder
     },
   },
   omp: {
     dir: ".omp",
-    skillPath: ["skills", "psmux"],
+    skillPath: ["skills", "psmux-agent-orchestrator"],
     postInstall: () => {
       // OhMyPi: pi.skills in package.json handles discovery
     },
   },
   omc: {
     dir: ".omc",
-    skillPath: ["skills", "psmux"],
+    skillPath: ["skills", "psmux-agent-orchestrator"],
     postInstall: (target) => {
       // OhMyClaude: write OMC agent config
       const omcDir = resolve(target, "..", "..");
@@ -75,7 +75,7 @@ const HARNESS_CONFIG = {
   },
   agy: {
     dir: ".agy",
-    skillPath: ["skills", "psmux"],
+    skillPath: ["skills", "psmux-agent-orchestrator"],
     postInstall: (target) => {
       // agy: write agent definitions
       const agyDir = resolve(target, "..", "..");
@@ -91,7 +91,7 @@ const HARNESS_CONFIG = {
   },
   cursor: {
     dir: ".cursor",
-    skillPath: ["skills", "psmux"],
+    skillPath: ["skills", "psmux-agent-orchestrator"],
     postInstall: (target) => {
       // Cursor: write .cursorrules reference
       const rulesPath = resolve(target, "..", "..", ".cursorrules");
@@ -99,8 +99,8 @@ const HARNESS_CONFIG = {
         "# psmux Agent Orchestration",
         "",
         "This project uses psmux for multi-agent orchestration on Windows.",
-        "See .cursor/skills/psmux/SKILL.md for the full skill definition.",
-        "See .cursor/skills/psmux/agents/ for sub-agent specifications.",
+        "See .cursor/skills/psmux-agent-orchestrator/SKILL.md for the full skill definition.",
+        "See .cursor/skills/psmux-agent-orchestrator/agents/ for sub-agent specifications.",
         "",
         "Available agents: orchestrator, design, research, ml-engineer, evaluator, preview, hooks-master",
       ].join("\n");
@@ -167,12 +167,12 @@ function showHelp() {
     psmux-install [--claude|--codex|--omp|--omc|--agy|--cursor|--all]
 
   Options:
-    --claude     Install for Claude Code  (.claude/skills/psmux)
-    --codex      Install for Codex         (.codex/skills/psmux)
-    --omp        Install for OhMyPi        (.omp/skills/psmux)
-    --omc        Install for OhMyClaude    (.omc/skills/psmux)
-    --agy        Install for agy CLI       (.agy/skills/psmux)
-    --cursor     Install for Cursor        (.cursor/skills/psmux)
+    --claude     Install for Claude Code  (.claude/skills/psmux-agent-orchestrator)
+    --codex      Install for Codex         (.codex/skills/psmux-agent-orchestrator)
+    --omp        Install for OhMyPi        (.omp/skills/psmux-agent-orchestrator)
+    --omc        Install for OhMyClaude    (.omc/skills/psmux-agent-orchestrator)
+    --agy        Install for agy CLI       (.agy/skills/psmux-agent-orchestrator)
+    --cursor     Install for Cursor        (.cursor/skills/psmux-agent-orchestrator)
     --all        Install for all detected harnesses
 
   Examples:

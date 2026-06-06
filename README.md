@@ -114,12 +114,12 @@ psmux kill-session -t stage-implement
 
 | Harness | Skill Dir | Agents Dir | Special Handling |
 |---------|-----------|------------|------------------|
-| Claude Code | `.claude/skills/psmux` | `agents/` | Writes `.claude/agents/psmux-orchestrator.md` for sub-agent routing |
-| Codex | `.codex/skills/psmux` | `agents/` | Reads `agents/openai.yaml` for UI metadata |
-| OhMyPi | `.omp/skills/psmux` | `agents/` | Uses `pi.skills` config in package.json |
-| OhMyClaude | `.omc/skills/psmux` | `agents/` | Writes OMC agent config for agent routing |
-| agy CLI | `.agy/skills/psmux` | `agents/` | Writes individual agent defs to `.agy/agents/` |
-| Cursor | `.cursor/skills/psmux` | `agents/` | Writes `.cursorrules` reference |
+| Claude Code | `.claude/skills/psmux-agent-orchestrator` | `agents/` | Writes `.claude/agents/psmux-orchestrator.md` for sub-agent routing |
+| Codex | `.codex/skills/psmux-agent-orchestrator` | `agents/` | Reads `agents/openai.yaml` for UI metadata |
+| OhMyPi | `.omp/skills/psmux-agent-orchestrator` | `agents/` | Uses `pi.skills` config in package.json |
+| OhMyClaude | `.omc/skills/psmux-agent-orchestrator` | `agents/` | Writes OMC agent config for agent routing |
+| agy CLI | `.agy/skills/psmux-agent-orchestrator` | `agents/` | Writes individual agent defs to `.agy/agents/` |
+| Cursor | `.cursor/skills/psmux-agent-orchestrator` | `agents/` | Writes `.cursorrules` reference |
 
 ## Prerequisites
 

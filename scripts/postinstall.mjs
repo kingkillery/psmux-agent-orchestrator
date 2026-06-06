@@ -16,12 +16,12 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const SKILL_DIR = resolve(__dirname, "..");
 
 const HARNESS_PATHS = [
-  { name: "Claude Code",  dir: ".claude",  skillPath: ["skills", "psmux"] },
-  { name: "Codex",        dir: ".codex",   skillPath: ["skills", "psmux"] },
-  { name: "OhMyPi",       dir: ".omp",     skillPath: ["skills", "psmux"] },
-  { name: "OhMyClaude",   dir: ".omc",     skillPath: ["skills", "psmux"] },
-  { name: "agy",          dir: ".agy",     skillPath: ["skills", "psmux"] },
-  { name: "Cursor",       dir: ".cursor",  skillPath: ["skills", "psmux"] },
+  { name: "Claude Code",  dir: ".claude",  skillPath: ["skills", "psmux-agent-orchestrator"] },
+  { name: "Codex",        dir: ".codex",   skillPath: ["skills", "psmux-agent-orchestrator"] },
+  { name: "OhMyPi",       dir: ".omp",     skillPath: ["skills", "psmux-agent-orchestrator"] },
+  { name: "OhMyClaude",   dir: ".omc",     skillPath: ["skills", "psmux-agent-orchestrator"] },
+  { name: "agy",          dir: ".agy",     skillPath: ["skills", "psmux-agent-orchestrator"] },
+  { name: "Cursor",       dir: ".cursor",  skillPath: ["skills", "psmux-agent-orchestrator"] },
 ];
 
 function getHome() {

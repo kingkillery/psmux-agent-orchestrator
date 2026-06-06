@@ -1,5 +1,5 @@
 ---
-name: psmux
+name: psmux-agent-orchestrator
 description: "Orchestrate multiple sub-agents on Windows using psmux (tmux-compatible terminal multiplexer). Use when spawning parallel agent sessions (Codex, Claude Code, OMP), running interactive TUI agents in background panes, capturing pane output for monitoring, or coordinating multi-agent workflows on Windows. Do NOT use on Linux/macOS — use native tmux instead. psmux is installed as `psmux`, `pmux`, and `tmux` on this machine."
 ---
 
