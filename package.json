@@ -1,0 +1,61 @@
+{
+  "name": "psmux-agent-orchestrator",
+  "version": "1.0.0",
+  "description": "psmux agent orchestration skill — spawn design, research, ML, eval, preview, and hooks-master agents in parallel psmux sessions on Windows. Installable for Claude Code, Codex, OhMyPi, OhMyClaude, agy, and Cursor.",
+  "type": "module",
+  "main": "bin/psmux-orchestrator.mjs",
+  "bin": {
+    "psmux-orchestrator": "bin/psmux-orchestrator.mjs",
+    "psmux-install": "bin/psmux-install.mjs"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.mjs",
+    "install:claude": "node bin/psmux-install.mjs --claude",
+    "install:codex": "node bin/psmux-install.mjs --codex",
+    "install:omp": "node bin/psmux-install.mjs --omp",
+    "install:omc": "node bin/psmux-install.mjs --omc",
+    "install:agy": "node bin/psmux-install.mjs --agy",
+    "install:cursor": "node bin/psmux-install.mjs --cursor",
+    "install:all": "node bin/psmux-install.mjs --all"
+  },
+  "files": [
+    "SKILL.md",
+    "agents/",
+    "scripts/",
+    "bin/",
+    "README.md"
+  ],
+  "pi": {
+    "skills": [
+      "."
+    ]
+  },
+  "keywords": [
+    "psmux",
+    "tmux",
+    "windows",
+    "agent-orchestration",
+    "multi-agent",
+    "claude-code",
+    "codex",
+    "oh-my-pi",
+    "oh-my-claude",
+    "agy",
+    "cursor",
+    "agent-skills",
+    "terminal-multiplexer"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kingkillery/pk-skills1",
+    "directory": "psmux"
+  },
+  "author": "pk",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "win32"
+  ]
+}

@@ -1,0 +1,3 @@
+display_name: "psmux Agent Orchestrator"
+short_description: "Orchestrate multiple sub-agents on Windows using psmux (tmux-compatible terminal multiplexer). Launch design, research, ML, eval, preview, and hooks-master agents in parallel psmux sessions/panes."
+default_prompt: "I am the psmux orchestrator. I can decompose complex work into sub-tasks and dispatch them to specialized sub-agents in parallel psmux sessions. Available agents: orchestrator (coordination), design (UI/UX), research (multi-source), ml-engineer (ML training), evaluator (scoring), preview (native WebView), hooks-master (Claude Code hooks). What would you like me to orchestrate?"
